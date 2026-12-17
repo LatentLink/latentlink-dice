@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="DICE Collective Tech Stack overview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8FCFF"/>
+      <stop offset="1" stop-color="#E5F1FF"/>
+    </linearGradient>
+    <linearGradient id="deep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#003EB3"/>
+      <stop offset="1" stop-color="#0052D9"/>
+    </linearGradient>
+    <linearGradient id="mid" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0052D9"/>
+      <stop offset="1" stop-color="#0067D9"/>
+    </linearGradient>
+    <linearGradient id="light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#005ECB"/>
+      <stop offset="1" stop-color="#006CDD"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-20%" width="120%" height="150%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#003EB3" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <rect x="4" y="4" width="1592" height="992" rx="36" fill="url(#bg)" stroke="#CFE4FF" stroke-width="4"/>
+
+  <text x="64" y="62" font-family="Open Sans, Inter, Segoe UI, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0052D9">DICE COLLECTIVE TECH STACK</text>
+  <text x="64" y="108" font-family="Open Sans, Inter, Segoe UI, sans-serif" font-size="40" font-weight="700" fill="#0A2B66">Layered capabilities for controlled emergent collectives</text>
+  <text x="64" y="142" font-family="Open Sans, Inter, Segoe UI, sans-serif" font-size="17" fill="#5C7092">Not a product architecture — a concept/type map derived from the DICE briefing, transcript, and Q&amp;A.</text>
+
+  <!-- left: primary stack -->
+  <g font-family="Open Sans, Inter, Segoe UI, sans-serif">
+    <rect x="64" y="196" width="900" height="92" rx="22" fill="url(#deep)" filter="url(#shadow)"/>
+    <text x="94" y="233" font-size="24" font-weight="700" fill="#FFFFFF">08 · Mission / Application</text>
+    <text x="94" y="260" font-size="15" fill="#DFF5FF">human mission assignment · oversight · DoW use cases · guarantee contracts</text>
+
+    <rect x="64" y="306" width="900" height="92" rx="22" fill="url(#mid)" filter="url(#shadow)"/>
+    <text x="94" y="343" font-size="24" font-weight="700" fill="#FFFFFF">05 · Local Control / Alignment (TA2)</text>
+    <text x="94" y="370" font-size="15" fill="#DFF5FF">role coherence · mission alignment · uncertainty · interventions/fallback · proxy control</text>
+
+    <rect x="64" y="416" width="900" height="92" rx="22" fill="url(#mid)" filter="url(#shadow)"/>
+    <text x="94" y="453" font-size="24" font-weight="700" fill="#FFFFFF">04 · Agent Execution / Inference</text>
+    <text x="94" y="480" font-size="15" fill="#DFF5FF">heterogeneous LLM/VLM/VLA agents · local adaptor · open/closed model access · tools/actions</text>
+
+    <rect x="64" y="526" width="900" height="92" rx="22" fill="url(#light)" filter="url(#shadow)"/>
+    <text x="94" y="563" font-size="24" font-weight="700" fill="#FFFFFF">03 · State / Context / Memory</text>
+    <text x="94" y="590" font-size="15" fill="#E6F7FF">local memory/context · shared plan/context · observations · provenance/confidence</text>
+
+    <rect x="64" y="636" width="900" height="92" rx="22" fill="url(#light)" filter="url(#shadow)"/>
+    <text x="94" y="673" font-size="24" font-weight="700" fill="#FFFFFF">02 · Coordination / Agreement (TA1)</text>
+    <text x="94" y="700" font-size="15" fill="#E6F7FF">distributed task planning · allocation/mechanisms · consensus &amp; context fusion · replanning</text>
+
+    <rect x="64" y="746" width="900" height="92" rx="22" fill="url(#deep)" filter="url(#shadow)"/>
+    <text x="94" y="783" font-size="24" font-weight="700" fill="#FFFFFF">01 · P2P / Communication</text>
+    <text x="94" y="810" font-size="15" fill="#DFF5FF">sparse communication · peer discovery/messaging · degraded/comms-denied operation</text>
+
+    <rect x="64" y="856" width="900" height="92" rx="22" fill="#0A2B66" filter="url(#shadow)"/>
+    <text x="94" y="893" font-size="24" font-weight="700" fill="#FFFFFF">00 · Compute &amp; Scale Runtime</text>
+    <text x="94" y="920" font-size="15" fill="#DFF5FF">heterogeneous model inference · compute budgeting (no GFE) · scalable simulation runtime</text>
+  </g>
+
+  <!-- right: cross-cutting layers -->
+  <g font-family="Open Sans, Inter, Segoe UI, sans-serif">
+    <!-- 06 -->
+    <rect x="1000" y="196" width="536" height="148" rx="22" fill="#FFFFFF" stroke="#0052D9" stroke-width="4" filter="url(#shadow)"/>
+    <rect x="1016" y="220" width="8" height="100" rx="4" fill="#0052D9"/>
+    <text x="1044" y="232" font-size="19" font-weight="700" fill="#0A2B66">06 · Resilience / Trust / Controlled Emergence</text>
+    <text x="1044" y="264" font-size="14" fill="#5C7092">compromise / rogue / failure / conflicting-info containment</text>
+    <text x="1044" y="288" font-size="14" fill="#5C7092">drift &amp; entropy monitoring · emergence bounds · assurance</text>
+    <text x="1044" y="320" font-size="13" font-weight="700" fill="#0052D9">Vertical layer spanning all technical layers</text>
+
+    <!-- 07 -->
+    <rect x="1000" y="364" width="536" height="148" rx="22" fill="#FFFFFF" stroke="#00A8FF" stroke-width="4" filter="url(#shadow)"/>
+    <rect x="1016" y="388" width="8" height="100" rx="4" fill="#00A8FF"/>
+    <text x="1044" y="400" font-size="19" font-weight="700" fill="#0A2B66">07 · Evaluation / Digital Society (TA3)</text>
+    <text x="1044" y="432" font-size="14" fill="#5C7092">simulation domains · scenarios · perturbations</text>
+    <text x="1044" y="456" font-size="14" fill="#5C7092">experiments · metrics · baselines · open evaluation</text>
+    <text x="1044" y="488" font-size="13" font-weight="700" fill="#0052D9">Vertical layer spanning all technical layers</text>
+
+    <!-- 09 -->
+    <rect x="1000" y="532" width="536" height="148" rx="22" fill="#FFFFFF" stroke="#003EB3" stroke-width="4" filter="url(#shadow)"/>
+    <rect x="1016" y="556" width="8" height="100" rx="4" fill="#003EB3"/>
+    <text x="1044" y="568" font-size="19" font-weight="700" fill="#0A2B66">09 · Observability / Audit / Interoperability</text>
+    <text x="1044" y="600" font-size="14" fill="#5C7092">telemetry · audit/provenance · capability registry</text>
+    <text x="1044" y="624" font-size="14" fill="#5C7092">interface conformance · reproducibility packaging</text>
+    <text x="1044" y="656" font-size="13" font-weight="700" fill="#0052D9">Cross-cutting layer spanning all technical layers</text>
+
+    <!-- constraints -->
+    <rect x="1000" y="700" width="536" height="248" rx="22" fill="#F8FCFF" stroke="#CFE4FF" stroke-width="3" filter="url(#shadow)"/>
+    <text x="1034" y="735" font-size="15" font-weight="700" letter-spacing="2" fill="#0052D9">DICE CONSTRAINTS BAKED IN</text>
+    <text x="1034" y="777" font-size="14" fill="#395276">Sparse comms · partial observability · no shared truth</text>
+    <text x="1034" y="813" font-size="14" fill="#395276">Heterogeneous TA3 agents · open vs closed model access</text>
+    <text x="1034" y="849" font-size="14" fill="#395276">Failure / compromise / rogue / conflicting information</text>
+    <text x="1034" y="885" font-size="14" fill="#395276">Local decisions · bounded controlled emergence</text>
+    <text x="1034" y="921" font-size="14" fill="#395276">Simulation-only evaluation · DoW-relevant use cases</text>
+  </g>
+</svg>

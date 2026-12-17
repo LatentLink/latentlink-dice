@@ -1,0 +1,8 @@
+# Obsidian local vault configuration/workspace state
+.obsidian/
+**/.obsidian/
+
+# OS/editor noise
+.DS_Store
+*~
+*.swp

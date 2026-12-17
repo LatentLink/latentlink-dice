@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1150" width="1600" height="1150" role="img" aria-label="DICE stack cross-layer flows and couplings">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8FCFF"/>
+      <stop offset="1" stop-color="#E5F1FF"/>
+    </linearGradient>
+    <linearGradient id="deep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#003EB3"/>
+      <stop offset="1" stop-color="#0052D9"/>
+    </linearGradient>
+    <linearGradient id="mid" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0052D9"/>
+      <stop offset="1" stop-color="#0067D9"/>
+    </linearGradient>
+    <linearGradient id="light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#005ECB"/>
+      <stop offset="1" stop-color="#006CDD"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-20%" width="130%" height="150%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#003EB3" flood-opacity="0.15"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#003EB3"/>
+    </marker>
+    <marker id="arrow2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#00A8FF"/>
+    </marker>
+  </defs>
+
+  <rect x="4" y="4" width="1592" height="1142" rx="36" fill="url(#bg)" stroke="#CFE4FF" stroke-width="4"/>
+  <text x="64" y="62" font-family="Open Sans, Inter, Segoe UI, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0052D9">DICE STACK — CROSS-LAYER FLOWS</text>
+  <text x="64" y="108" font-family="Open Sans, Inter, Segoe UI, sans-serif" font-size="36" font-weight="700" fill="#0A2B66">From human intent to collective behavior and evaluation</text>
+
+  <!-- Row 1: 08 -->
+  <g font-family="Open Sans, Inter, Segoe UI, sans-serif">
+    <rect x="510" y="150" width="580" height="90" rx="20" fill="url(#deep)" filter="url(#shadow)"/>
+    <text x="544" y="188" font-size="22" font-weight="700" fill="#FFFFFF">08 · Mission / Application</text>
+    <text x="544" y="214" font-size="14" fill="#DFF5FF">human objective · oversight · DoW use cases · guarantee/assurance framing</text>
+  </g>
+
+  <!-- Row 2: 02 and 05 with generous contract gap -->
+  <g font-family="Open Sans, Inter, Segoe UI, sans-serif">
+    <rect x="64" y="310" width="430" height="124" rx="20" fill="url(#light)" filter="url(#shadow)"/>
+    <text x="94" y="345" font-size="20" font-weight="700" fill="#FFFFFF">02 · Coordination / Agreement (TA1)</text>
+    <text x="94" y="373" font-size="14" fill="#E6F7FF">distributed planning · allocation/mechanisms</text>
+    <text x="94" y="397" font-size="14" fill="#E6F7FF">consensus &amp; context fusion · replanning</text>
+
+    <rect x="1106" y="310" width="430" height="124" rx="20" fill="url(#mid)" filter="url(#shadow)"/>
+    <text x="1136" y="345" font-size="20" font-weight="700" fill="#FFFFFF">05 · Local Control / Alignment (TA2)</text>
+    <text x="1136" y="373" font-size="14" fill="#DFF5FF">role coherence · mission alignment · uncertainty</text>
+    <text x="1136" y="397" font-size="14" fill="#DFF5FF">interventions/fallback · guarantee contract</text>
+  </g>
+
+  <!-- Contract arrows between 02 and 05 -->
+  <g fill="none" stroke="#00A8FF" stroke-width="4" stroke-linecap="butt" marker-end="url(#arrow2)">
+    <path d="M494 352 H1094"/>
+    <path d="M1106 392 H506"/>
+  </g>
+  <text x="800" y="336" text-anchor="middle" font-family="Open Sans, Inter, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#0052D9">coordination expectations / invariance properties</text>
+  <text x="800" y="418" text-anchor="middle" font-family="Open Sans, Inter, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#0052D9">controller guarantee contract</text>
+
+  <!-- Row 3: 01, 03, 04 -->
+  <g font-family="Open Sans, Inter, Segoe UI, sans-serif">
+    <rect x="64" y="560" width="430" height="124" rx="20" fill="url(#deep)" filter="url(#shadow)"/>
+    <text x="94" y="595" font-size="20" font-weight="700" fill="#FFFFFF">01 · P2P / Communication</text>
+    <text x="94" y="623" font-size="14" fill="#DFF5FF">sparse peer messaging · discovery</text>
+    <text x="94" y="647" font-size="14" fill="#DFF5FF">degraded / comms-denied operation</text>
+
+    <rect x="585" y="560" width="430" height="124" rx="20" fill="url(#light)" filter="url(#shadow)"/>
+    <text x="615" y="595" font-size="20" font-weight="700" fill="#FFFFFF">03 · State / Context / Memory</text>
+    <text x="615" y="623" font-size="14" fill="#E6F7FF">local memory/context · shared plan/context</text>
+    <text x="615" y="647" font-size="14" fill="#E6F7FF">provenance · consistency &amp; invalidation</text>
+
+    <rect x="1106" y="560" width="430" height="124" rx="20" fill="url(#mid)" filter="url(#shadow)"/>
+    <text x="1136" y="595" font-size="20" font-weight="700" fill="#FFFFFF">04 · Agent Execution / Inference</text>
+    <text x="1136" y="623" font-size="14" fill="#DFF5FF">heterogeneous agents LLM/VLM/VLA</text>
+    <text x="1136" y="647" font-size="14" fill="#DFF5FF">local adaptor · open/closed access · tools/actions</text>
+  </g>
+
+  <!-- Row 4: foundation 00 -->
+  <g font-family="Open Sans, Inter, Segoe UI, sans-serif">
+    <rect x="64" y="770" width="1472" height="116" rx="20" fill="#0A2B66" filter="url(#shadow)"/>
+    <text x="94" y="808" font-size="21" font-weight="700" fill="#FFFFFF">00 · Compute &amp; Scale Runtime</text>
+    <text x="94" y="836" font-size="14" fill="#DFF5FF">heterogeneous model inference · compute budgeting (no GFE) · scalable simulation scheduler / transport capacity</text>
+    <text x="94" y="858" font-size="13" fill="#8FC6FF">Notional scale: 500 → 5K → 100K agents · 5K → 50K → 1M interactions · MSR-recovery O(N²) → O(N log N) → O(N)</text>
+  </g>
+
+  <!-- Row 5: vertical/cross-cutting cards -->
+  <g font-family="Open Sans, Inter, Segoe UI, sans-serif">
+    <rect x="64" y="946" width="470" height="150" rx="20" fill="#FFFFFF" stroke="#0052D9" stroke-width="4" filter="url(#shadow)"/>
+    <text x="94" y="977" font-size="17" font-weight="700" fill="#0A2B66">06 · Resilience / Trust /</text>
+    <text x="94" y="1001" font-size="17" font-weight="700" fill="#0A2B66">Controlled Emergence</text>
+    <text x="94" y="1029" font-size="14" fill="#5C7092">failure / rogue / conflicting-info containment</text>
+    <text x="94" y="1051" font-size="14" fill="#5C7092">policy/substrate resilience · drift/entropy monitors</text>
+    <text x="94" y="1075" font-size="13" font-weight="700" fill="#0052D9">Vertical resilience layer — spans all layers</text>
+
+    <rect x="565" y="946" width="470" height="150" rx="20" fill="#FFFFFF" stroke="#00A8FF" stroke-width="4" filter="url(#shadow)"/>
+    <text x="595" y="977" font-size="17" font-weight="700" fill="#0A2B66">07 · Evaluation /</text>
+    <text x="595" y="1001" font-size="17" font-weight="700" fill="#0A2B66">Digital Society (TA3)</text>
+    <text x="595" y="1029" font-size="14" fill="#5C7092">simulation · scenarios · perturbations · experiments 1–3</text>
+    <text x="595" y="1051" font-size="14" fill="#5C7092">metrics · baselines · open evaluation</text>
+    <text x="595" y="1075" font-size="13" font-weight="700" fill="#0052D9">Vertical evaluation layer — spans all layers</text>
+
+    <rect x="1066" y="946" width="470" height="150" rx="20" fill="#FFFFFF" stroke="#003EB3" stroke-width="4" filter="url(#shadow)"/>
+    <text x="1096" y="977" font-size="17" font-weight="700" fill="#0A2B66">09 · Observability / Audit /</text>
+    <text x="1096" y="1001" font-size="17" font-weight="700" fill="#0A2B66">Interoperability</text>
+    <text x="1096" y="1029" font-size="14" fill="#5C7092">telemetry · audit/provenance · capability registry</text>
+    <text x="1096" y="1051" font-size="14" fill="#5C7092">conformance · reproducibility · ground-truth audit</text>
+    <text x="1096" y="1075" font-size="13" font-weight="700" fill="#0052D9">Cross-cutting infrastructure layer — spans all layers</text>
+  </g>
+
+  <!-- Connectors from foundation to vertical/cross-cutting cards -->
+  <g fill="none" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round">
+    <path d="M299 886 V938" stroke="#0052D9"/>
+    <path d="M800 886 V938" stroke="#00A8FF"/>
+    <path d="M1301 886 V938" stroke="#003EB3"/>
+  </g>
+
+  <!-- Arrows (tips stop 12px short of target cards) -->
+  <g fill="none" stroke="#003EB3" stroke-width="5" stroke-linecap="butt" marker-end="url(#arrow)">
+    <!-- 08 to 02 and 05 -->
+    <path d="M800 240 C800 270 280 270 280 298"/>
+    <path d="M800 240 C800 270 1320 270 1320 298"/>
+    <!-- 02 -> 01; 05 -> 04 -->
+    <path d="M279 434 V548"/>
+    <path d="M1321 434 V548"/>
+    <!-- 02 -> 03, 05 -> 03 (context coupling) -->
+    <path d="M424 434 C424 492 760 492 760 548"/>
+    <path d="M1176 434 C1176 492 840 492 840 548"/>
+    <!-- 01 -> 03; 03 -> 04 -->
+    <path d="M494 622 H573"/>
+    <path d="M1015 622 H1094"/>
+    <!-- row 3 -> foundation -->
+    <path d="M279 684 V758"/>
+    <path d="M800 684 V758"/>
+    <path d="M1321 684 V758"/>
+  </g>
+</svg>

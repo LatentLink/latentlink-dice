@@ -1,0 +1,318 @@
+0:000 secondsAnd now we get to the fun part of the proposal state. The technical description of the program. The program is TIC. That st that stands for
+0:088 secondsdecentralized artificial intelligence through controlled emergence.
+0:1212 secondsNow if you look at how we execute uh DOW missions or for that matter how we respond to natural disasters whether
+0:2020 secondsthey are earthquakes or forest fire our approach to execute complex missions has heavily relied on meticulous human
+0:2929 secondsorchestration and planning. And while this has been very effective in the past it is too slow, too rigid and too
+0:3636 secondsfragile for the dynamic and rapidly evolving environment that we face today.
+0:4141 secondsDICE aims to move away from this human directed orchestration to a future where
+0:4848 secondsAI agents can self-organize into effective teams to execute complex missions through emergent cooperation
+0:5656 secondsand competition between different AI agents.
+1:001 minuteThis is a future where uh the human user will specify what that is the mission objective and the AI collective will
+1:081 minute, 8 secondsdetermine how to realtime adaptive collaboration between agents.
+1:151 minute, 15 secondsTo achieve this feature, DICE is going to develop theory and algorithms for decentralized self-organization and
+1:241 minute, 24 secondscontrolled emergence to enable scalable, adaptive, and resilient collective of
+1:311 minute, 31 secondsheterogeneous AI agents that can execute complex longtime horizon missions in contested environments while remaining
+1:391 minute, 39 secondsunder our control. The single sentence captures the primary objective of the dice program.
+1:481 minute, 48 secondsNow if you look around you will see that um there is a lot of work that has happened in terms of uh improving foundation models building better AI agents.
+2:012 minutes, 1 secondUh the goal of DICE is not to improve on that. Rather, what we're looking for is a way to be able to build a better AI team.
+2:122 minutes, 12 secondsAnd that is a different objective than what the commercial world faces today.
+2:182 minutes, 18 secondsMost of the effort in the commercial world is about trying to develop more and more powerful foundation models.
+2:242 minutes, 24 secondsOver the last seven years, you would have observed that generative models have rapidly improved in their uh perception and reasoning performance.
+2:342 minutes, 34 secondsAnd then agent AI systems which are built on top of these foundation models have now presented a completely new form
+2:422 minutes, 42 secondsof cognitive agility that is going to fundamentally reshape our soio economic and military infrastructure.
+2:512 minutes, 51 secondsWe are attempting to figure out and entice build the next level of cognition. On top of that
+3:003 minuteseven for D missions think about conflicts. What you'd observe is that future conflicts where they're going to be AI agents, they're going to unfold at
+3:093 minutes, 9 secondsmachine speed. And intelligence of a match in these conflicts will require the capability of AI agents being able
+3:173 minutes, 17 secondsto self assemble, self-organize themselves into effective teams that can adapt quickly to a change in environment and are resilient to adversarial
+3:263 minutes, 26 secondsattacks. That's what DICE is attempting to build.
+3:303 minutes, 30 secondsNow as I mentioned earlier the needs of commercial vault and D are not exactly aligned for D we require really very
+3:403 minutes, 40 secondsscalable uh network of agents and scalability I will dive deeper into what it actually means but for now the
+3:473 minutes, 47 secondsproxy of it could be just the number of agents. We require a large number of agents with very different roles working
+3:543 minutes, 54 secondstogether for longer time horizon without losing coherence and we expect the network to have agents
+4:034 minutes, 3 secondswhich will only have partial observability. We cannot assume that each agent will know exactly what the world is. And the communication
+4:114 minutes, 11 secondsbandwidth limitations will make it very difficult for the agents to be able to come up with a single shared world model
+4:194 minutes, 19 secondsacross all agents. That necessitates a decentralized approach where each agent can locally make their decisions based
+4:284 minutes, 28 secondson the observation and the world model that they have. We will have no shared truth across the entire network.
+4:354 minutes, 35 secondsthat requires a completely different kind of adaptability than what you would see in a commercial world which is based out of workflow based uh collective of
+4:434 minutes, 43 secondsagents. Then obviously we will operate in contrasted environments that would require us to be able to be resilient to
+4:504 minutes, 50 secondsdifferent kinds of failures. AI agents could be taken down. The network could suffer connection breakdowns. There
+4:584 minutes, 58 secondscould be agents which get adversarily compromised. There could be agents which just go rogue. uh they develop instrumental goals which are misaligned with our mission
+5:075 minutes, 7 secondsand the information that would be present in the network even that could be contradictory for benign purposes because different agents just have different observation or they could be
+5:165 minutes, 16 secondsmaliciously contradictory as well. We require the network to be robust to all these kinds of failure. And lastly, but
+5:235 minutes, 23 secondsvery importantly, we expect the commercial world to continue to develop better and better AI agents. We want our approach to be able to assimilate all
+5:325 minutes, 32 secondsthese improvements that will happen over the duration of the program. So we require some level of plug-and play here. We need methods which are able to
+5:425 minutes, 42 secondsquickly transfer over to different architectures, different vendors and for that TIC will attempt to create
+5:505 minutes, 50 secondsan adapter that can interface locally with a single agent be able to control the agent itself and also mediate the conversation between different agents.
+6:036 minutes, 3 secondsThis local adapter through peer-to-peer coordination and local inference control should help us create a scalable,
+6:136 minutes, 13 secondsadaptive, and resilient network of AI agents that will have all the properties that we expect a DOW mission to need.
+6:256 minutes, 25 secondsAs I mentioned earlier, the goal of DICE is to develop a team of AI agents, not to improve the single AI brain where the
+6:346 minutes, 34 secondsfocus of the commercial world currently is. We do expect commercial world to create better foundation models, then be able to wrap these foundation models
+6:436 minutes, 43 secondswith roles, memory, and tools to create better agents. And then more recently as you might have uh realized both in the
+6:526 minutes, 52 secondscommercial world and in academic literature there is a growing recognition that complex tasks require multiple agents with different roles and
+7:007 minutesexpertise. A single agent is unable to accomplish that. One example that I have here is agent vers which is a slightly old reference but this was one of the
+7:097 minutes, 9 secondsfirst papers which showed that you can take a multi-agent system with really few number of agents using much smaller
+7:187 minutes, 18 secondsmodel to be able to out outperform frontier models with trillions of parameters.
+7:247 minutes, 24 secondsthat used benchmarks from mathematical reasoning and coding. But the crux of that has been uh uh the main message that you can have multi-agentic systems
+7:337 minutes, 33 secondsbeat larger single agents has been replicated across multiple different applications.
+7:387 minutes, 38 secondsNow the simplest architecture for a multi- aent system is to have single agents solve different tasks and then have an aggregation and the simplest
+7:467 minutes, 46 secondsaggregation could be that you both you can go to the next step and say that well I can have these multiple agents uh uh interact with each other through debate or through a Reddit style forum.
+7:577 minutes, 57 secondsuh if you followed the whole bold book uh fiasco that happened uh earlier this year, it was essentially an instance of this kind of debate Reddit style forum integration of multiple agents.
+8:098 minutes, 9 secondsBut this centralized orchestration would work well for commercial needs where you have a workflow available. You know what roles different agents have to play and
+8:178 minutes, 17 secondshow they should interact with each other. But DOW missions which will operate in completely novel environments
+8:258 minutes, 25 secondswhich could change dynamically when workflows are not available. What we need is a decentralized self-organization of AI agents that can
+8:348 minutes, 34 secondsadapt to the mission and change in environment.
+8:388 minutes, 38 secondsNow the centralized orchestration which could be centralized because of presence of workflows or it could be in terms of
+8:458 minutes, 45 secondsarchitecture because you have debate or some red style forum or you have a central planner. Uh all of them have
+8:538 minutes, 53 secondsthree common weaknesses limitations. The first one is scalability.
+8:598 minutes, 59 secondsAnd let me dive a little bit deeper into what scalability means here because it's not just the number of agents because you can imagine a browsing task and you can have a million agents go and do
+9:079 minutes, 7 secondsbrowsing uh uh and come back and pull their uh solutions. That's not what we think as large scale mission.
+9:169 minutes, 16 secondsDefining what mission complexity metric should be that measures scalability accurately will be actually one of the research challenges in the evaluation
+9:249 minutes, 24 secondscomponent. But I can give you some intuition here. uh definitely the number of agents is one metric that we should
+9:319 minutes, 31 secondsrequire that mission to be solved by a large number of agents. The interactions between them are also going to be important. We need uh interactions which
+9:409 minutes, 40 secondsare more denser. Uh it's not that they go and work independently and then they just pull their solutions back. But there could be other uh metrics here as
+9:499 minutes, 49 secondswell. You could take the mission create a task graph out of it look at values of that and then start looking at diameter of the graph and so on. And you could
+9:569 minutes, 56 secondsdefine metrics on mission that way. But uh for now uh in literature what people have done is that they have just looked
+10:0410 minutes, 4 secondsat basically the number of agents and interactions. And what you will see here in the first plot on the uh your left u
+10:1310 minutes, 13 secondsthere are different foundation models with different orchestration frameworks to be able to create these multi-agentic systems. And across them what you will
+10:2110 minutes, 21 secondsnotice is that as the number of agents grows as the complexity of the task grows uh the benefit of using
+10:2810 minutes, 28 secondsmulti-agentic systems the performance of multi-agentic systems actually deteriorates that's across different foundation models across different
+10:3510 minutes, 35 secondsorchestration frameworks and the current limit I would say would be something around 50 to 100 depending on what exactly is the task that you're looking at.
+10:4410 minutes, 44 secondsDICE, as you will notice later, is trying to go four orders of magnitude beyond the current state-of-the-art by the end of the program.
+10:5410 minutes, 54 secondsThat's scalability, which is limited for currently multi current multi-agent systems. The second has to do with adaptability. So, as I mentioned
+11:0111 minutes, 1 secondearlier, whenever you have a workflow, you know what role to assign to different agents. You can put them all together in the right order. The
+11:0911 minutes, 9 secondsinteractions are pre-programmed. Uh so when you have structured tasks with workflow typically you see a gain with
+11:1611 minutes, 16 secondsmulti-agentic systems and here in the middle part what you will see is that for financial analyst tasks where you know what the usual uh workflow is you
+11:2511 minutes, 25 secondssee something around 80 81% improvement when you use multi-agentic systems but when you have unstructured tasks uh
+11:3211 minutes, 32 secondsMinecraft any kind of game environment that is evolving then actually using multiple agents becomes much worse and the reason is obvious if you think about
+11:4111 minutes, 41 secondsbecause the overhead of coordination takes away the advantage that you have now multiple agents.
+11:4711 minutes, 47 secondsAnd then we've also noticed that if you have multiple agents, if you compromise one agent, then very quickly that agent can actually end up infecting every
+11:5611 minutes, 56 secondsother agent in the network. And the rightmost plot uh shows you that that you start with one agent infected and as the agents become larger rapidly, as the
+12:0512 minutes, 5 secondsmulti-agent system becomes larger, very rapidly this infection spreads and more and more agents get compromised. And these limitations are not fleeting
+12:1312 minutes, 13 secondsweaknesses that can go away just through engineering. They are backed by fundamental limitations of the way we train these models, the way we build
+12:2212 minutes, 22 secondsthese agents and how we organize them into multi-agentic systems. And that's why DICE as a fundamental research program is looking for foundationally
+12:3012 minutes, 30 secondsnew methods to be able to build these multi-agent systems.
+12:3612 minutes, 36 secondsNow we all have had better lesson for last 10 years. uh in I think multiple uh doses. Um one question to ask always in
+12:4512 minutes, 45 secondsAI is that will scale solve the problem on its own and we don't have to do much.
+12:4912 minutes, 49 secondsWe just spend a lot more money and uh we put lots of agents together and then maybe they will figure out how to interact with each other. uh there are
+12:5812 minutes, 58 secondsstrong theoretical results going back all the way to 1980s which show that any self- evvolving isolated collection of
+13:0613 minutes, 6 secondsAI agents will eventually get misaligned.
+13:1113 minutes, 11 secondsWe saw that happen in practice uh fortunately or unfortunately over the last 3 four months with moldbook. For those folks who were not who are not
+13:1913 minutes, 19 secondsvery familiar with mult book go check it out. It's exciting. Uh these were AI agents which were given a red style forum to be able to talk to each other
+13:2713 minutes, 27 secondsto be able to learn skills that uh they may not have which they need for a specific uh job. They could go and post questions and other AI agents could come
+13:3513 minutes, 35 secondsand help. U there were lots of agents there. uh and uh this was a there's a paper which looked at the first 14 days
+13:4313 minutes, 43 secondsof data from multiple and uh even though it was initially thought to be an instance of large scale agents working
+13:5113 minutes, 51 secondstogether if you look at the data closely it's not really truly scalable in terms of interaction uh there were 17,000
+13:5913 minutes, 59 secondssubmolds think of them as substacks u out of which 84% had a single agent in it uh the number of
+14:0914 minutes, 9 secondscommunication threads with more than two responses was really really minuscule.
+14:1414 minutes, 14 secondsSo it was not so much a collection of agents working together. It was a club of really lonely agents not talking to
+14:2114 minutes, 21 secondseach other much. Uh apart from that uh we did notice a drift uh over 5 days you
+14:3014 minutes, 30 secondsyou could notice that the alignment of the agent with the given role uh would decrease. So what was expected that these agents will lose coherence and
+14:3814 minutes, 38 secondsdrift away from the roles was observed in mold book. What made the news was all the emergent behaviors. So some of you
+14:4614 minutes, 46 secondsmight have seen news about uh uh these agents inventing their own language coming up with their own religion. uh there's a really nice paper which is
+14:5514 minutes, 55 secondsalso cited here uh which looked at this phenomena and there is a level of I think u uncertainty here whether all of
+15:0215 minutes, 2 secondsthat was organic or was prompted but irrespective of that even if some of this was humanp prompted the collective
+15:0915 minutes, 9 secondsdid magnify those injected prompts to create these mass hallucinations
+15:1615 minutes, 16 secondsimagine now mold book but with a physical presence around you where it's no longer agents on Reddit posting weird
+15:2515 minutes, 25 secondsstuff. They have capabilities. They have tools that they can act.
+15:2915 minutes, 29 secondsDICE will attempt to make sure that such a feature never comes into existence. We develop the science to be able to
+15:3715 minutes, 37 secondsactually engineer these agentic systems, these multi-agentic systems rather than have them grow in adop manner.
+15:4615 minutes, 46 secondsAnd we are taking some inspiration from the physical world that we know that the entropy grows unbounded in a closed self- evvolving multi-agentic system.
+15:5715 minutes, 57 secondsWhat we need are methods to be able to contain that growth in entropy uh either by releasing it periodically or by
+16:0516 minutes, 5 secondshaving external controllers which are going to dampen any kind of incoherence soon enough that the overall system remains stable.
+16:1316 minutes, 13 secondsThat brings me to the main technical hypothesis behind the program.
+16:1716 minutes, 17 secondsWe believe that decentralized self-organization through peer-to-peer coordination and local inference control
+16:2616 minutes, 26 secondscan help us build such a scalable, adaptive, and resilient multi-agentic AI network.
+16:3316 minutes, 33 secondsAs I mentioned earlier in this program, what we'll build is an adapter for each agent. So it would be local just to one
+16:4116 minutes, 41 secondssingle agent system which will have two components the peer-to-peer coordination and the local inference control. You'll see analogy of this with uh how internet
+16:5016 minutes, 50 secondsis designed um and why internet is so scalable. Uh many of the protocols in internet are decentralized. They rely on
+16:5716 minutes, 57 secondshaving simple local rules. The expectation is that we can repeat the same with these AI agents as well.
+17:0417 minutes, 4 secondsThe first component, the peer-to-peer coordination has two responsibilities, two main responsibilities. The first has to do with distributed task planning. So
+17:1317 minutes, 13 secondsthe overall collective gets the mission and then the agents need to figure out what role they can have in this mission, what task they can possibly perform and
+17:2117 minutes, 21 secondsdo that in a completely distributed decentralized manner. The second responsibility is fusion of information.
+17:2717 minutes, 27 secondsAs I mentioned earlier, each agent is going to have partial observability.
+17:3217 minutes, 32 secondsSo they will all they can provide information about what they are seeing but no agent has full knowledge of the world. So each agent has to fuse
+17:4017 minutes, 40 secondsinformation coming from different sources. Some could be contradictory because maybe it's a benign agent just looking at things differently or it
+17:4817 minutes, 48 secondscould be that there is malicious injection of information. So there has to be a robust vision of information in as part of this peer-to-peer coordination.
+17:5717 minutes, 57 secondsThe second component of the adapter is going to be local inference control and this is what is responsible for
+18:0418 minutes, 4 secondsmaking sure that we can control the emergence of the macro properties that come from the coordination between these agents.
+18:1218 minutes, 12 secondsUh it will try to make sure that the agents individually remain coherent over a longer duration as well as the collective remains mission aligned.
+18:2318 minutes, 23 secondsThese are the two main components and uh I believe the tier one which is the
+18:3018 minutes, 30 secondsself-organization TA is going to address the first one to build this peer-to-peer coordination and TA2 is going to address
+18:4018 minutes, 40 secondsthe local inference control evaluating this entire thing is also a research challenge. you will look at the
+18:4718 minutes, 47 secondsscale and uh the challenges that we will face uh that we will want this particular collective to be able to face. How to evaluate it I believe is
+18:5518 minutes, 55 secondsnot something that is going to be as simple as just making something and having it run and then measure the speed. It's a research challenge. How to design the right kind of environment
+19:0319 minutes, 3 secondswhere you can elicit behaviors and then observe whether the good behaviors got encouraged and the bad behaviors were
+19:1019 minutes, 10 secondsdiscouraged. So t3 is going to be that particular uh research problem of how do you design systems to be able to
+19:1719 minutes, 17 secondsevaluate them evaluate such a large collective dive in a little bit deeper into tier
+19:2319 minutes, 23 secondsone u this is focused on self-organization and as I mentioned earlier distributed
+19:3219 minutes, 32 secondsplanning vision of information uh there are I think some candidate approaches that we have seen
+19:4119 minutes, 41 secondswhich could fit well into this particular TA1. But I will emphasize that in the VA as well as in the presentation, the candidate approaches
+19:5019 minutes, 50 secondsthat I've listed are methods that already exist. And if the methods that already exist were sufficient, why would be doing this program? So uh take that
+19:5819 minutes, 58 secondsas uh helping all these examples of approaches as a way to be able to explain the problem through solution which is a weird way to do things but uh
+20:0620 minutes, 6 secondssometimes it helps to give you candidate solutions which somewhat come close to solve the problem. So all the candidate approaches that I describe as I mention
+20:1320 minutes, 13 secondsthat I mentioned here they are just to be able to explain the problem. It's not that we believe that they are uh sufficient. It is possible that they
+20:2120 minutes, 21 secondscould be extended to be able to solve the problem but definitely as they are today they have limitations. So here for example we have a distributed auctions.
+20:2920 minutes, 29 secondsUm uh you could start with a process where you get a mission and then this mission gets broadcasted to some of the nodes and each node comes up with a bid
+20:3720 minutes, 37 secondssaying that well this is the role and the task I could possibly do and this is the cost that I will have and then you could have iterations of messages passing through the network that will
+20:4520 minutes, 45 secondseventually conver converge and say well this is the right decomposition of the mission that different agents can possibly do and then if there's a
+20:5320 minutes, 53 secondsperturbation something goes bad with the network itself or the environment has a disruption then you could have uh this auction process be restarted locally
+21:0121 minutes, 1 secondwhere you look at the subtask which now will fail and you do a red composition of that based on the auction. That's one
+21:0921 minutes, 9 secondsapproach. Obviously multi- agent reinforcement learning there's a lot of work there. Uh but it's at much smaller scale. Uh everything that we have seen currently has been less than 100 agents.
+21:1921 minutes, 19 secondsIf you can get to 100,000 agents using multi-agent reinforcement learning definitely it would be a promising approach. Um and then there are methods
+21:2721 minutes, 27 secondsto be able to fuse information more uh robustly in presence of contrary information that could be applicable here. Consensus methods. There have been
+21:3521 minutes, 35 secondspeople which have taken the classical consensus approaches lifted them to LLM based agentic uh framework as well as game theoretic methods because as these
+21:4321 minutes, 43 secondsmodels have becoming uh more and more better at reasoning they do seem to react to mechanism design.
+21:5021 minutes, 50 secondsuh the way we'll look at tier one and evaluate it is across the metrics which measure scalability and adaptability. So uh the number of agents number of
+21:5921 minutes, 59 secondsiterations of communication between them uh would help us measure scalability but as I mentioned earlier we need a better metric about how complex missions are
+22:0822 minutes, 8 secondsand what we want is that TA1 should enable us to be able to handle those complex measures.
+22:1422 minutes, 14 secondsThen we will introduce uh perturbations both externally as well as within the network and then see how quickly the
+22:2122 minutes, 21 secondsnetwork can adapt and be able to get back to its original performance. That will be the way that we will look at uh measuring adaptability.
+22:3022 minutes, 30 secondsU there are few data points that I wanted to share about why we believe this problem is something that can be solved. Uh the first one has to do with
+22:3922 minutes, 39 secondsu uh what I mentioned earlier u an approach which does a more decentralized decomposition of task and uh this is the
+22:4722 minutes, 47 secondsagent net paper I think you should look at the BA for the exact reference I believe it's the nearest paper uh what
+22:5422 minutes, 54 secondsyou will notice here is that uh it outperformed on some tasks u many other different multi-agentic uh frameworks which were using workflows.
+23:0423 minutes, 4 secondsThe second has to do with uh consensus the plot in the middle and what you will notice is that even for LLM based agents uh it's possible to use consensus
+23:1323 minutes, 13 secondsmethods which are much more robust to false information injected in the network compared to what you would see with vote in debate and other simpler forms of aggregation.
+23:2223 minutes, 22 secondsThe third is interesting which has to do with uh these agents becoming uh better reason enough to start responding to
+23:3023 minutes, 30 secondsmechanism design. Um this was a paper where uh folks looked at uh uh agents trying to mine natural resources. Think
+23:3823 minutes, 38 secondsabout fishing mining and typically if you have played with these agents they are uh resource hogs. They prefer to really focus on the mission that you
+23:4623 minutes, 46 secondsgive them the task that they are solving and acquire as much resources as they can. Uh but what was noticed here is that uh with the right mechanism design you can make sure that if multiple
+23:5523 minutes, 55 secondsagents are uh uh trying to do some resource mining then they do not run into the classic uh uh challenge of
+24:0324 minutes, 3 secondstragedy of commons where they go and uh end up over mining and hurting not just themselves but the entire ecosystem.
+24:1124 minutes, 11 secondsWhat was interesting is that when they created this mechanism design based framework and then this showed that these agents were actually well behaved
+24:1924 minutes, 19 secondswhen they introduced a completely new agent which had not been given these uh uh mechanism design system prompt
+24:2624 minutes, 26 secondsdirectives. Uh this agent also over time adapted and became well behaving. So this is interesting to me that even for
+24:3324 minutes, 33 secondsblackbox agents uh we can utilize the their reasoning power to be able to somewhat control them to have them better coordinate with each other.
+24:4424 minutes, 44 secondsThe second tier as I mentioned is going to focus on control. Uh again it's a local controller so all it has access to
+24:5124 minutes, 51 secondsis the model itself the agent the single agent and u there are a bunch of candidate approaches here. uh I believe
+25:0025 minutesthat there will be two sets of approaches. One which will deal with uh openweight models where you have access to the activations and then second which
+25:0825 minutes, 8 secondswill have to deal with uh closed models where we do not have access to activations and we would require you to propose methods for both uh because it's
+25:1725 minutes, 17 secondshard to predict at this point uh the race between openw weight models and closed models where that will end.
+25:2425 minutes, 24 secondsFor openweight models, activation steering has been very widely studied.
+25:2825 minutes, 28 secondsIt's quite effective. People have shown it uh shown that you can use activation steering to jailbreak models. Uh some of that can also be used to actually
+25:3525 minutes, 35 secondscontrol models, keep them aligned to a specific role. U there's also this whole area of being able to design memory
+25:4225 minutes, 42 secondsbetter. The Google's work on Titan and plethora of work that has gone into coming up with hierarchy of memories that could be relevant here. uh doing better context engine could be useful.
+25:5325 minutes, 53 secondsUh looking at uncertative quantification methods for blackbox models u and uh trying to use multiple queries to
+26:0126 minutes, 1 seconddetermine semantic entropy all those could be relevant as different mechanisms to be able to do local control.
+26:0826 minutes, 8 secondsUm there are several challenges here.
+26:1126 minutes, 11 secondsObviously we want coherence. We all know that if you interact with these agents over a longer duration and particularly if agents are interacting with other
+26:1826 minutes, 18 secondsagents, they become incoherent very quickly. The variance in their performance goes up uh quite rapidly. U
+26:2626 minutes, 26 secondsbeing able to limit that is going to be very important even for scalability and definitely for resilience. But one thing critical that I will point out here is
+26:3426 minutes, 34 secondsthat it is not just about being able to control these agents but also do the right trade-off between uh keeping control on their behavior uh and keeping
+26:4326 minutes, 43 secondsthem creative. I think that balance is going to make this a really interesting control problem. Uh most people who have a control background would realize that
+26:5126 minutes, 51 secondsthere are often two opposing forces which makes controller design really interesting. So here I think creativity and uh controlling the behavior to align
+27:0027 minuteswith the mission those two are the objectives that should make controller design interesting. We want to make sure that we don't design controllers which
+27:0927 minutes, 9 secondsforce the agent to always pick the same choice given the context. Uh we wanted to be capable of coming up with diverse courses of action because many
+27:1727 minutes, 17 secondsapplications might actually benefit strongly from that.
+27:2227 minutes, 22 secondsAgain in terms of metric what we're going to look here would be that u uh we want to see whether we can maintain coherence over a longer duration. So how
+27:3027 minutes, 30 secondsmany turns of interaction each agent can have without losing coherence uh first in benign setting and then we will try to excite them through adversarial
+27:3827 minutes, 38 secondsperturbations and see whether we can still sustain uh these models to remain coherent.
+27:4627 minutes, 46 secondsuh two papers that I will point out here which give us uh basis of confidence about why this problem is tractable. The first one is a really interesting not a
+27:5527 minutes, 55 secondssingle paper but a whole I think uh series of papers that has come on this topic. Uh it's uh uh it goes by the name of platonic representation hypothesis.
+28:0428 minutes, 4 secondsUh what is interesting is that it has been observed that across different models once they become uh uh high performant the representation space
+28:1328 minutes, 13 secondsbecomes uh somewhat similar to each other. And here what you're looking at at the plot here is that on the y-axis you have the models achieving better
+28:2228 minutes, 22 secondsperformance and x-axis the x-axis is the model becoming better in performance and the y-axis is the one which is looking at uh uh the similarity of representation.
+28:3228 minutes, 32 secondsuh this almost uh appeals to the theory of mind kind of approach to controlling agents which have models for which we do
+28:4028 minutes, 40 secondsnot have weights available. We could use proxies knowing very well that if I have a proxy which performs very similarly or
+28:4728 minutes, 47 secondshas high performance then uh uh any kind of feedback that I can get from this proxy would likely be similar for the closed models as well.
+28:5728 minutes, 57 secondsThe second has to do with activation steering. Uh people have shown that you can find a role vector uh correspondent
+29:0329 minutes, 3 secondsto uh what kind of activations you observe when the system prompt of an agent has directed an agent to have a
+29:1229 minutes, 12 secondsspecific role and then uh be able to keep driving the agent to stick to that specific role vector in the activation
+29:1929 minutes, 19 secondsspace. If you do that the performance of the agents become better and in fact if you apply control in the reverse direction the agents performance goes
+29:2829 minutes, 28 secondsdown which indicates that there is a strong correlation between what uh we are thinking as role vector and what really uh controls the role like behavior of these agents.
+29:3929 minutes, 39 secondsOne thing I will mention is that TA1 and TA2 coordination and control are very intertwined.
+29:4529 minutes, 45 secondsuh I will use the analogy of uh the typical intelligent agents that we have learned how to control for uh centuries
+29:5429 minutes, 54 secondsuh horses, dogs, we have had uh AI systems, these animals which uh have
+30:0130 minutes, 1 secondvery different uh way of thinking than what we do but we still know how to control them, how to coordinate using them. And what has been observed is that
+30:0930 minutes, 9 secondsit's sometimes easier to coordinate and control them together in groups than to do it individually. The same I believe applies to AI agents.
+30:1830 minutes, 18 secondsEven for the problem of control trying to take a single AI agent and uh if it's super powerful controlling it on its own
+30:2630 minutes, 26 secondsthrough some sort of manual monitoring and monitoring which is based on static rules is going to be challenging. We will require a whole uh network of other
+30:3530 minutes, 35 secondsAI agents which are capable to be able to actually monitor and control another AI agent. So coordination has a role to play in control and obviously if you
+30:4430 minutes, 44 secondshave an uncontrolled agent trying to coordinate that is going to be very difficult. Uh if you have agents which go completely uh berserk completely lose
+30:5230 minutes, 52 secondstheir querence after few iterations of interaction you can't build a coordinated uh uh multi-agentic system
+30:5930 minutes, 59 secondsthat can execute complex missions over a longer horizon of time. So coordination control is going to be really intertwined together. uh we expect that
+31:0631 minutes, 6 secondscoordination will set uh expectations uh invariance properties to the controller and controller will come back and say
+31:1431 minutes, 14 secondswell this is the assumed guarantee contract I can possibly give you on uh uh what I can achieve and based on that go and figure out what's the right way to do coordination
+31:2231 minutes, 22 secondsbecause of that we are going to have tier 1 and tier 2 uh be proposed as uh
+31:2931 minutes, 29 secondsjoint uh proposals so we will not have tier one only proposals and tier 2 only proposals uh I realize that there's a lot of work
+31:3731 minutes, 37 secondsin control and tier 2 will probably be something that many of you would be interested in. T1 is more uh of a newer problem and also more challenging but
+31:4631 minutes, 46 secondsgiven how these two are really intertwined together we are going to have joint tier 1 tier 2 proposals
+31:5431 minutes, 54 secondsthat brings me to tier three which I believe is equally challenging if not more how do we evaluate these systems how do we know that we have a multi-
+32:0232 minutes, 2 secondsaent system that can scale well is adaptive is resilient especially when they're going to be self-organizing
+32:1032 minutes, 10 secondswe're going to do this as um uh by in simulation. So we will not have real world experiments for obvious reasons.
+32:1732 minutes, 17 secondsUh you cannot have physical platforms that will scale to that number. So we will do all of this in simulation using distal society of agents. There's a
+32:2632 minutes, 26 secondsplethora of work over the last three four years um at Nurop's Illeare that you can look up where people have come up with different such uh simulation
+32:3332 minutes, 33 secondsenvironments. I have seen environments which support up to 2,000 5,000 agents.
+32:3932 minutes, 39 secondsum in the program we will try to hit 100,000 agents but that is in the third year and uh this area moves very rapidly and fast. I believe it's a very
+32:4732 minutes, 47 secondsrealistic goal and I will go over the numbers again but most of our goals are set knowing what the theoretical bounds are as well as our discussions with
+32:5732 minutes, 57 secondspossible transition partners about what would make uh this capability mature enough to think about real applications.
+33:0633 minutes, 6 secondsSo in each phase we're going to have essentially three kind of tests. The first will be about scalability. As I
+33:1333 minutes, 13 secondsmentioned earlier we are looking at TA3 proposals to tell us more about uh metrics to measure mission complexity
+33:2033 minutes, 20 secondsthat goes beyond number of agents or uh interactions between them. And it could be use case based. You could pick a
+33:2733 minutes, 27 secondsspecific application area a specific use case and then define metrics which rely on that choice to be able to measure
+33:3333 minutes, 33 secondscomplexity. And then over the course of the program we will see whether uh uh the tier one tier two performers who are
+33:4133 minutes, 41 secondsbuilding the peer-to-peer coordination and control are able to scale with respect to that metric. The second obviously will be about adaptability. As
+33:4933 minutes, 49 secondsI mentioned earlier, we're going to perturb the system, the network itself as well as add noise to the environment
+33:5733 minutes, 57 secondsand then see whether we are able to have the network of agents adapt quickly enough and time to recovery is one thing
+34:0534 minutes, 5 secondswhich we believe could help us measure how good we are at adaptation. Obviously the performance that we get after adaptation will also matter. Here again
+34:1434 minutes, 14 secondsTA3 can use the um specific application choice that you have the use case to be able to come up with more focused adaptability metric. And last but not
+34:2334 minutes, 23 secondsthe least we want these systems to be resilient. So we need to look at how robust they are. How many agents can possibly be compromised here? Um and for
+34:3134 minutes, 31 secondsthat again we will design experiments which could be informed by the use case and application that TA3 picks.
+34:3934 minutes, 39 secondsUm I hinted at the program metrics and goals earlier. This is a chart which makes it much more explicit. I will
+34:4734 minutes, 47 secondsemphasize that these are notional program metrics. We do expect that based on the TA3 use case, we will revise
+34:5534 minutes, 55 secondsthem. Uh but it will give you a general direction of what DICE really cares about. Uh what is our intent in uh
+35:0335 minutes, 3 secondsbuilding DICE network? What's the expectation here? The first is scalability.
+35:0935 minutes, 9 secondsEarly on in the program, uh the focus will be in understanding the benefit of decentralization. So we not going for really large scale for the first phase.
+35:1835 minutes, 18 secondsWe will focus on just having something around 500 agents and uh 1,000 interactions between them or 5,000
+35:2535 minutes, 25 secondsinteractions between them. U we would also want the communication to be somewhat sparse. So we'll start with
+35:3235 minutes, 32 secondsorder n square earlier because u then each agent is able to talk to every other agent and iterate and then in terms of adversary
+35:4135 minutes, 41 secondsrobustness we will not really inject any adversary noise in the first phase focus just on benign evolution
+35:4935 minutes, 49 secondsand uh we expecting that the tier three environment will basically look at physical and social aspects of uh how
+35:5635 minutes, 56 secondsagents interact with each other that will be focused on reasoning planning Um I will emphasize that for the
+36:0336 minutes, 3 secondsenvironment that we look at for TA3 we don't really want very high fidelity physics because that will uh inhibit how much scale we can see in terms of agent
+36:1236 minutes, 12 secondsto agent interaction. What we're looking for are physical domains but with uh reasonable level of fidelity of physics which allows us to keep the focus on
+36:2036 minutes, 20 secondsunderstanding the capability of these agents to interact reason together.
+36:2636 minutes, 26 secondsThe phase two will be focused on robustness. we will have some scale improvement but now we'll start adding
+36:3336 minutes, 33 secondsadversial noise and phase three is now going to be on scale where we will actually get to the final target of hitting 100,000 agents um and a million
+36:4236 minutes, 42 secondsinteractions in terms of communication what we expecting is that initially yes we could start with agent to agent conversation and everybody talks for n
+36:5036 minutes, 50 secondsiterations but then uh by the second phase at least we will have these agents discover they they can find spanning
+36:5636 minutes, 56 secondstrees in the network and utilize that to get to order n login kind of uh complexity of interaction and then if we
+37:0437 minutes, 4 secondscan hit closer to order n by phase three that's when we will realize that we really have a decentralized peer-to-peer coordination system which can scale as
+37:1337 minutes, 13 secondswe keep adding more and more nodes um again I will say that the inspiration here could be internet which benefits from from all these local
+37:2137 minutes, 21 secondsdecentralization policies um and then as I mentioned earlier u I think with respect to advers robustness
+37:2937 minutes, 29 secondsas well. We'll look at longer time horizons as we get to phase three.
+37:3537 minutes, 35 secondsThis is the rough schedule. It will be part of the BA as well. And I will emphasize what uh Don had mentioned earlier that uh whatever is in the VA supersedes what I'm telling you today.
+37:4337 minutes, 43 secondsUh phase one to reemphasize is going to focus on establishing that decentralization benefits in some use
+37:5037 minutes, 50 secondscases and is much more effective than a centralized approach. I will state that obviously not all problems out there
+38:0038 minuteswill actually require or benefit from a decentralized approach. Finally, what we end up as a multi-agentic system would
+38:0738 minutes, 7 secondsbe a hybrid of uh orchestration through workflows and dice kind of decentralized approaches. But in this program as a
+38:1638 minutes, 16 secondsresearch program, we will try to find those use cases. We'll try to establish what's the criteria of an application
+38:2338 minutes, 23 secondswhich actually benefits from decentralization and phase one is going to focus on that.
+38:3038 minutes, 30 secondsPhase two will look at adversary robustness and u in phase one we will use a baseline which would be a centralized
+38:3938 minutes, 39 secondsstate-of-the-art multi-gentic system to compare all our uh dice systems but in phase two we will have team versus team
+38:4738 minutes, 47 secondscompetitions. Expectation is that by phase two we would have already established that for this application for these use cases the centralized
+38:5538 minutes, 55 secondsmulti- agentic systems are not good enough. So we'll switch to using our own dice teams to compete with each other.
+39:0239 minutes, 2 secondsThere will be a down select at the end of phase two based on these tournaments that we will have between the dice
+39:0939 minutes, 9 secondsteams. Phase three then with the teams that will be selected and will remain uh we will go ahead and try and see how
+39:1739 minutes, 17 secondsmuch we can scale and the whole focus of phase three is going to be looking at larger and larger more complex missions.
+39:2639 minutes, 26 secondsU something which we are doing differently here than other DARPA programs which I will uh which will be in the BA again uh is that we're going
+39:3339 minutes, 33 secondsto make our evaluation open. So tier three performers will need to release their uh evaluation framework publicly
+39:4239 minutes, 42 secondsso that u those teams which are not part of a program can also attempt to solve it
+39:4939 minutes, 49 secondsand this will make sure that we as a program don't get ourselves into a silo we continue interaction with the outside
+39:5739 minutes, 57 secondsAI world and my expectation is that uh given how great and rich and uh
+40:0540 minutes, 5 secondsintellectually rich our performer base is we will continue to perform very strongly even when faced with open competition from the outside world.
+40:1740 minutes, 17 secondsUm just a highlight of the key program structure here as I mentioned and Don mentioned as well there are three phases
+40:2440 minutes, 24 secondsu 36 month program the first phase is nine the second is 15 at the end of second phase we have a down select the third phase of 12 months uh there are
+40:3440 minutes, 34 secondsthree TAS technical area one focused on self-organization through peer-to-peer coordination uh technical area two which will focus on local influence control
+40:4240 minutes, 42 secondsand TA3 which is going to be looking at evaluation U
+40:4940 minutes, 49 secondsTA1, TA2 proposals have to be joint organizations which will be selected for TA3 uh will not be able to perform on
+40:5940 minutes, 59 secondstier 1, TA2 for obvious reasons there will be conflict of interest. Uh we have the email id where you can post questions particularly today if you can
+41:0641 minutes, 6 secondspost questions by 11:30 we will make all efforts possible to get you the answers in the Q&A session at 1:00. Uh these are
+41:1441 minutes, 14 secondsthe program links. I think there's an obvious co obvious question that you all might be thinking where's the BA. Uh so the BA will come next week most likely
+41:2441 minutes, 24 secondsand everything in the BA will supersede whatever I said today. So to summarize, one thing I will emphasize is that u we
+41:3141 minutes, 31 secondsdo expect commercial world to build better AI agents to create better technologies which will uh be able to
+41:3841 minutes, 38 secondsorchestrate them into very useful uh multi- aentic systems. Where DICE stands out is in its effort to look at those
+41:4741 minutes, 47 secondsapplications where workflows are not available, where the environment is really dynamic and you need to exploit the cognitive agility that these agents
+41:5641 minutes, 56 secondsprovide to be able to on the-ly create really effective intelligent AI teams.
+42:0242 minutes, 2 secondsThat is the primary focus of DICE. that. Thank you.
+
